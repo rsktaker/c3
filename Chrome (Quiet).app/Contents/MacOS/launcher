@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /usr/bin/open -ga "Google Chrome" --args --silent-debugger-extension-api
